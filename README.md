@@ -1,6 +1,10 @@
 # Melody in Frame — SYMPHONY "Your Melody" image generator
 
-Entry for the make.fun bounty **"Melody in Frame: Show Your SYMPHONY Prelude Notes"**
+[![make.fun](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
+[![rank](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/hksongpeng-sudo/melody-in-frame/rank.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
+[![reward](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/hksongpeng-sudo/melody-in-frame/reward.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
+
+Entry for the make.fun bounty [**"Melody in Frame: Show Your SYMPHONY Prelude Notes"**](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
 ($10, 8 places). `main.ts` draws the user's SYMPHONY "Your Melody" section
 as a 1024×1024 RGB PNG: 8 notes on a treble staff in a single measure, plus
 the Melody No. — entirely by code (no screenshots, photos or downloaded
